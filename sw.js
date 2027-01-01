@@ -1,7 +1,7 @@
 // Mi Rutina - service worker
 // Abre rapido aunque la senal sea mala: si la red tarda mas de 3 s, usa la copia guardada
 // y sigue descargando la version nueva en segundo plano para la proxima vez.
-const CACHE = 'mi-rutina-202612311800';
+const CACHE = 'mi-rutina-202701010200';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 const TIMEOUT = 3000;
 
